@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TaskFlow - Gérez vos tâches simplement et efficacement">
+  <title>TaskFlow – Votre gestionnaire de tâches intelligent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h1 class="hero-title">Organisez votre travail,<br>libérez votre potentiel</h1>
+        <p class="hero-subtitle">
+          TaskFlow vous aide à prioriser, planifier et collaborer sur vos projets
+          en toute simplicité. Rejoignez plus de 50&nbsp;000 équipes.
+        </p>
+        <a href="#" class="btn btn--primary">Commencer gratuitement</a>
+        <span class="hero-meta">Aucune carte bancaire requise</span>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Aperçu de l'application TaskFlow">
+        <!--Aperçu de l'app-->
+        <svg class="hero-mockup" viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Fond -->
+          <rect width="480" height="360" rx="16" fill="#fff"/>
+
+          <!-- Sidebar -->
+          <rect x="0" y="0" width="110" height="360" fill="#F0F2FF" rx="16"/>
+          <rect x="18" y="20" width="74" height="8" rx="4" fill="#5B6ABF" opacity=".3"/>
+          <rect x="18" y="42" width="74" height="6" rx="3" fill="#5B6ABF" opacity=".15"/>
+          <rect x="18" y="56" width="74" height="6" rx="3" fill="#5B6ABF" opacity=".15"/>
+          <rect x="18" y="70" width="74" height="6" rx="3" fill="#5B6ABF" opacity=".15"/>
+          <rect x="18" y="92" width="74" height="6" rx="3" fill="#5B6ABF" opacity=".15"/>
+          <rect x="18" y="106" width="74" height="6" rx="3" fill="#5B6ABF" opacity=".15"/>
+          <rect x="18" y="120" width="74" height="6" rx="3" fill="#5B6ABF" opacity=".15"/>
+
+          <!-- Avatar sidebar -->
+          <circle cx="55" cy="310" r="18" fill="#5B6ABF" opacity=".7"/>
+          <rect x="40" y="340" width="30" height="4" rx="2" fill="#5B6ABF" opacity=".35"/>
+
+          <!-- Header -->
+          <rect x="130" y="16" width="200" height="8" rx="4" fill="#2D3436" opacity=".15"/>
+          <rect x="130" y="32" width="120" height="6" rx="3" fill="#2D3436" opacity=".08"/>
+          <circle cx="420" cy="20" r="10" fill="#5B6ABF" opacity=".2"/>
+          <circle cx="450" cy="20" r="10" fill="#5B6ABF" opacity=".15"/>
+
+          <!-- Colonne Kanban 1 – À faire -->
+          <rect x="130" y="52" width="104" height="290" rx="10" fill="#F8F9FA"/>
+          <rect x="142" y="64" width="60" height="6" rx="3" fill="#2D3436" opacity=".15"/>
+          <rect x="142" y="82" width="80" height="50" rx="6" fill="#fff" stroke="#E2E8F0" stroke-width="1"/>
+          <rect x="148" y="90" width="50" height="4" rx="2" fill="#2D3436" opacity=".12"/>
+          <rect x="148" y="100" width="66" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <rect x="148" y="108" width="40" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <circle cx="200" cy="116" r="6" fill="#5B6ABF"/>
+          <rect x="142" y="140" width="80" height="50" rx="6" fill="#fff" stroke="#E2E8F0" stroke-width="1"/>
+          <rect x="148" y="148" width="55" height="4" rx="2" fill="#2D3436" opacity=".12"/>
+          <rect x="148" y="158" width="66" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <rect x="148" y="166" width="30" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <circle cx="200" cy="174" r="6" fill="#00B894"/>
+
+          <rect x="142" y="200" width="80" height="50" rx="6" fill="#fff" stroke="#E2E8F0" stroke-width="1"/>
+          <rect x="148" y="208" width="40" height="4" rx="2" fill="#2D3436" opacity=".12"/>
+          <rect x="148" y="218" width="66" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <rect x="148" y="226" width="50" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <circle cx="200" cy="234" r="6" fill="#E17055"/>
+
+          <!-- Colonne Kanban 2 – En cours -->
+          <rect x="244" y="52" width="104" height="290" rx="10" fill="#F8F9FA"/>
+          <rect x="256" y="64" width="70" height="6" rx="3" fill="#2D3436" opacity=".15"/>
+          <rect x="256" y="82" width="80" height="60" rx="6" fill="#fff" stroke="#5B6ABF" stroke-width="1.5"/>
+          <rect x="262" y="90" width="55" height="4" rx="2" fill="#2D3436" opacity=".12"/>
+          <rect x="262" y="100" width="66" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <rect x="262" y="108" width="40" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <rect x="262" y="118" width="30" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <circle cx="314" cy="126" r="6" fill="#FDCB6E"/>
+          <rect x="256" y="152" width="80" height="60" rx="6" fill="#fff" stroke="#E2E8F0" stroke-width="1"/>
+          <rect x="262" y="160" width="50" height="4" rx="2" fill="#2D3436" opacity=".12"/>
+          <rect x="262" y="170" width="66" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <rect x="262" y="178" width="35" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <circle cx="314" cy="196" r="6" fill="#5B6ABF"/>
+
+          <!-- Colonne Kanban 3 – Terminé -->
+          <rect x="358" y="52" width="104" height="290" rx="10" fill="#F8F9FA"/>
+          <rect x="370" y="64" width="60" height="6" rx="3" fill="#2D3436" opacity=".15"/>
+          <rect x="370" y="82" width="80" height="40" rx="6" fill="#fff" stroke="#E2E8F0" stroke-width="1"/>
+          <rect x="376" y="90" width="55" height="4" rx="2" fill="#2D3436" opacity=".12"/>
+          <rect x="376" y="100" width="66" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <circle cx="428" cy="108" r="6" fill="#00B894"/>
+          <rect x="370" y="132" width="80" height="40" rx="6" fill="#fff" stroke="#E2E8F0" stroke-width="1"/>
+          <rect x="376" y="140" width="30" height="4" rx="2" fill="#2D3436" opacity=".12"/>
+          <rect x="376" y="150" width="66" height="3" rx="1.5" fill="#2D3436" opacity=".08"/>
+          <circle cx="428" cy="158" r="6" fill="#00B894"/>
+
+          <!-- Badge notification -->
+          <rect x="370" y="186" width="48" height="22" rx="11" fill="#5B6ABF"/>
+          <text x="394" y="201" text-anchor="middle" fill="#fff" font-size="10" font-weight="700" font-family="system-ui">+3</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!--FONCTIONNALITÉS-->
+  <section class="features" id="features">
+    <div class="container">
+      <h2 class="section-title">Tout ce dont vous avez besoin</h2>
+      <p class="section-subtitle">Des fonctionnalités pensées pour votre productivité</p>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-card-icon feature-card-icon--blue">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3 class="feature-card-title">Tâches intelligentes</h3>
+          <p class="feature-card-desc">
+            Créez des tâches avec des priorités, des échéances et des rappels automatiques.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card-icon feature-card-icon--green">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="feature-card-title">Collaboration temps-réel</h3>
+          <p class="feature-card-desc">
+            Travaillez simultanément avec votre équipe, commentez et suivez les progrès.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card-icon feature-card-icon--orange">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3 class="feature-card-title">Tableaux Kanban</h3>
+          <p class="feature-card-desc">
+            Visualisez votre flux de travail avec des colonnes personnalisables par projet.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS-->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section-title">Ils nous font confiance</h2>
+      <p class="section-subtitle">Des milliers d'équipes utilisent TaskFlow au quotidien</p>
+
+      <div class="testimonials-grid">
+        <blockquote class="testimonial-card">
+          <p class="testimonial-card-text">
+            "TaskFlow a transformé notre façon de travailler. Nous livrons 2x plus
+            de projets depuis que nous l'utilisons."
+          </p>
+          <footer class="testimonial-card-author">
+            <div class="testimonial-card-avatar" aria-hidden="true">S</div>
+            <div>
+              <strong class="testimonial-card-name">Sophie Laurent</strong>
+              <span class="testimonial-card-role">CTO, TechBridge</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial-card">
+          <p class="testimonial-card-text">
+            "L'interface est intuitive et les intégrations avec Slack et GitHub
+            sont un vrai gain de temps."
+          </p>
+          <footer class="testimonial-card-author">
+            <div class="testimonial-card-avatar" aria-hidden="true">M</div>
+            <div>
+              <strong class="testimonial-card-name">Maxime Dupont</strong>
+              <span class="testimonial-card-role">Lead Dev, WeScale</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial-card">
+          <p class="testimonial-card-text">
+            "Enfin un outil qui combine simplicité et puissance. Mes équipes
+            l'ont adopté en une semaine."
+          </p>
+          <footer class="testimonial-card-author">
+            <div class="testimonial-card-avatar" aria-hidden="true">C</div>
+            <div>
+              <strong class="testimonial-card-name">Claire Moreau</strong>
+              <span class="testimonial-card-role">CEO, InnovLab</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING-->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <h2 class="section-title">Un tarif pour chaque équipe</h2>
+      <p class="section-subtitle">Pas de frais cachés, évoluez à votre rythme</p>
+
+      <div class="pricing-grid">
+        <article class="pricing-card">
+          <h3 class="pricing-card-title">Starter</h3>
+          <p class="pricing-card-price"><span class="pricing-card-amount">0</span> € / mois</p>
+          <ul class="pricing-card-features">
+            <li>Jusqu'à 5 membres</li>
+            <li>10 projets</li>
+            <li>Tâches illimitées</li>
+            <li>Support par email</li>
+          </ul>
+          <a href="#" class="btn btn--ghost">Démarrer</a>
+        </article>
+
+        <article class="pricing-card pricing-card--popular">
+          <p class="pricing-card-badge">POPULAIRE</p>
+          <h3 class="pricing-card-title">Pro</h3>
+          <p class="pricing-card-price"><span class="pricing-card-amount">12</span> € / mois</p>
+          <ul class="pricing-card-features">
+            <li>Membres illimités</li>
+            <li>Projets illimités</li>
+            <li>Tableaux Kanban</li>
+            <li>Intégrations (Slack, GitHub)</li>
+            <li>Support prioritaire</li>
+          </ul>
+          <a href="#" class="btn btn--primary">Essayer 14 jours</a>
+        </article>
+
+        <article class="pricing-card">
+          <h3 class="pricing-card-title">Enterprise</h3>
+          <p class="pricing-card-price"><span class="pricing-card-amount">Contact</span></p>
+          <ul class="pricing-card-features">
+            <li>SSO & audit logs</li>
+            <li>SLA garanti</li>
+            <li>Stockage illimité</li>
+            <li>API dédiée</li>
+            <li>Support 24/7</li>
+          </ul>
+          <a href="#" class="btn btn--ghost">Nous contacter</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="cta">
+    <div class="container cta-inner">
+      <h2 class="cta-title">Prêt à passer au niveau supérieur ?</h2>
+      <p class="cta-text">
+        Rejoignez les 50&nbsp;000 équipes qui ont déjà adopté TaskFlow.
+      </p>
+      <a href="#" class="btn btn--light">Démarrer votre essai gratuit</a>
+      <p class="cta-footnote">Sans engagement · Résiliez à tout moment</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">TaskFlow</span>
+        <p class="footer-tagline">La productivité simplifiée.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigation pied de page">
+        <div class="footer-col">
+          <h4 class="footer-heading">Produit</h4>
+          <ul class="footer-list">
+            <li><a href="#">Fonctionnalités</a></li>
+            <li><a href="#">Tarifs</a></li>
+            <li><a href="#">API</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Ressources</h4>
+          <ul class="footer-list">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Société</h4>
+          <ul class="footer-list">
+            <li><a href="#">À propos</a></li>
+            <li><a href="#">Carrières</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <p class="footer-copy">&copy; 2026 TaskFlow. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
